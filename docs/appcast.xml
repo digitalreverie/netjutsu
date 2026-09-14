@@ -3,6 +3,40 @@
     <channel>
         <title>NetJutsu</title>
         <item>
+            <title>1.0.0-beta.5</title>
+            <link>https://netjutsu.io</link>
+            <pubDate>Mon, 14 Sep 2026 01:47:23 +0000</pubDate>
+            <sparkle:version>6</sparkle:version>
+            <sparkle:shortVersionString>1.0.0-beta.5</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[
+<h4>New</h4>
+<ul>
+<li>See where every request comes from: a Source column and a one-click scope bar for</li>
+</ul>
+<p>Mac apps, each iOS Simulator, the Android emulator, and devices on your network.</p>
+<p>Narrow to one device, or one app on it. "Source" is also available in the filter bar.</p>
+<h4>Fixed</h4>
+<ul>
+<li>Requests could hang on slow networks (e.g. 3G) when the first connection attempt</li>
+</ul>
+<p>took longer than 250 ms.</p>
+<ul>
+<li>Map Local rules could change precedence after toggling one; order is now stable.</li>
+<li>Clear was slow after the app had been open for a long time.</li>
+</ul>
+<h4>Changed</h4>
+<ul>
+<li>Map Local and other editor windows no longer reopen at launch; the main window</li>
+</ul>
+<p>remembers its size.</p>
+            ]]></description>
+            <enclosure
+                url="https://github.com/digitalreverie/netjutsu/releases/download/1.0.0-beta.5/NetJutsu.zip"
+                type="application/octet-stream"
+                sparkle:edSignature="bLITDpuNi50BoBj+5jMocve8vXD9N6z37j0B6qnYcnGGLkWZRvXBdRGu2gcvdim8uM8j4CUKFQJH5ndvCWLjCQ==" length="12471070" />
+        </item>
+        <item>
             <title>1.0.0-beta.4</title>
             <link>https://netjutsu.io</link>
             <pubDate>Thu, 20 Aug 2026 01:10:42 +0000</pubDate>
