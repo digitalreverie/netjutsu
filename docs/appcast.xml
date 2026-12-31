@@ -3,6 +3,36 @@
     <channel>
         <title>NetJutsu</title>
         <item>
+            <title>1.0.0</title>
+            <link>https://netjutsu.io</link>
+            <pubDate>Thu, 31 Dec 2026 00:42:04 +0000</pubDate>
+            <sparkle:version>7</sparkle:version>
+            <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[
+<p>NetJutsu is out of beta. Thanks to everyone who tried the betas and sent feedback.</p>
+<h4>New</h4>
+<ul>
+<li>Map Local editor redesigned: Headers and Body are now tabs, so the body gets the whole window. Headers are edited as name/value rows, and the status code stays visible next to the tabs.</li>
+<li>Map Local and Scripts lists work like other Mac lists: click to select, double-click or Return to open, right-click for Edit and Delete, and the Delete key removes the selected item.</li>
+<li>Android emulator setup now covers every booted emulator at once.</li>
+</ul>
+<h4>Fixed</h4>
+<ul>
+<li>Opening a very large response body in an editor (e.g. Map Local from a 1.8 MB minified JavaScript file) could freeze NetJutsu and use up all of the Mac's memory. Map Local, Edit &amp; Resend and the script editor are all fixed.</li>
+<li>Traffic from newer Android emulator images showed up as Mac traffic. It's now shown under Android Emulator.</li>
+</ul>
+<h4>Changed</h4>
+<ul>
+<li>Deleting a Map Local rule or a script now asks for confirmation.</li>
+</ul>
+            ]]></description>
+            <enclosure
+                url="https://github.com/digitalreverie/netjutsu/releases/download/1.0.0/NetJutsu.zip"
+                type="application/octet-stream"
+                sparkle:edSignature="Rb+gjqu4jmVoqZ5N8A9B2No1a1kMotuLyABK09nm5Pa6sKs1K6FijE+YqrW2Jw6zbgGCAZk5LzCveofcn5JHBw==" length="12501052" />
+        </item>
+        <item>
             <title>1.0.0-beta.5</title>
             <link>https://netjutsu.io</link>
             <pubDate>Mon, 14 Sep 2026 01:47:23 +0000</pubDate>
